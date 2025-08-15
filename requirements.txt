@@ -1,0 +1,10 @@
+google-adk
+litellm
+python-dotenv
+PyMuPDF
+openai
+python-pptx
+pillow
+pytesseract
+opencv-python
+numpy
